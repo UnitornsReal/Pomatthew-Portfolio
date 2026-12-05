@@ -29,6 +29,7 @@ window.CONFIG = {
   ],
 
   games: [
+    { id: 10777969180, role: 'Gameplay Programmer' },
     {
       id: 10481791182,
       role: 'Gameplay Programmer',
