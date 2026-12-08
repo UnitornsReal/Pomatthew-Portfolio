@@ -29,13 +29,18 @@ window.CONFIG = {
   ],
 
   games: [
+    { id: 10769801424, role: 'Gameplay Programmer' },
     { id: 10777969180, role: 'Gameplay Programmer' },
     {
       id: 10481791182,
       role: 'Gameplay Programmer',
       note: 'Placeholder Note, ignore this for now lol'
     },
-    { id: 10769801424, role: 'Gameplay Programmer' },
+    {
+      id: 8620685718,
+      role: 'Gameplay Programmer',
+      note: 'Placeholder Note, ignore this for now lol'
+    },
     {
       id: 2818991557,
       role: 'Gameplay Programmer',
@@ -73,11 +78,6 @@ window.CONFIG = {
     },
     {
       id: 6693297751,
-      role: 'Gameplay Programmer',
-      note: 'Placeholder Note, ignore this for now lol'
-    },
-    {
-      id: 8620685718,
       role: 'Gameplay Programmer',
       note: 'Placeholder Note, ignore this for now lol'
     }
